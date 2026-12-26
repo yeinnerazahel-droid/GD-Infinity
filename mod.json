@@ -3,38 +3,39 @@
   "gd": "2.2074",
   "id": "infinity.gd_infinity",
   "name": "GD Infinity",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "developer": "yeinnerazahel-droid",
-  "description": "AI-assisted Geometry Dash level creation toolkit with configurable AI providers and a neon interface.",
+  "description": "Premium AI-assisted Geometry Dash level design with configurable providers and a neon interface.",
   "dependencies": {},
   "settings": {
     "ai-title": {
       "type": "title",
       "name": "INFINITY AI",
-      "description": "Configura un proveedor de IA. Gemini ofrece una cuota gratuita sujeta a los límites y condiciones de Google."
+      "description": "Claude es el proveedor preferido. También podés elegir Gemini u otro servicio compatible. Cada proveedor requiere su propia API key; el acceso gratuito depende del proveedor y sus límites."
     },
     "ai-provider": {
       "type": "string",
       "name": "Proveedor de IA",
-      "default": "gemini",
-      "one-of": ["gemini", "openai-compatible"]
+      "default": "claude",
+      "one-of": ["claude", "gemini", "openai-compatible"]
     },
     "ai-model": {
       "type": "string",
-      "name": "Modelo",
-      "default": "gemini-2.5-flash"
+      "name": "Identificador del modelo",
+      "default": "claude-sonnet-4-5",
+      "description": "Usá el identificador exacto que acepta tu proveedor."
     },
     "ai-api-key": {
       "type": "string",
       "name": "API key",
       "default": "",
-      "description": "Tu clave se guarda en la configuración local de Geode; no la compartas ni publiques capturas que la muestren."
+      "description": "Clave del proveedor elegido. No la compartás ni la subás al repositorio."
     },
     "ai-base-url": {
       "type": "string",
       "name": "URL base compatible con OpenAI",
       "default": "https://api.openai.com/v1",
-      "description": "Solo se usa cuando el proveedor es openai-compatible. Debe ser una URL HTTPS de confianza."
+      "description": "Solo se usa con openai-compatible. Requiere HTTPS y un servicio compatible."
     },
     "visual-title": {
       "type": "title",
