@@ -1,6 +1,9 @@
 {
   "geode": "4.0.0",
-  "gd": "2.2074",
+  "gd": {
+    "android": "2.2074",
+    "win": "2.2074"
+  },
   "id": "infinity.gd_infinity",
   "name": "GD Infinity",
   "version": "0.3.0",
@@ -17,7 +20,11 @@
       "type": "string",
       "name": "Proveedor de IA",
       "default": "claude",
-      "one-of": ["claude", "gemini", "openai-compatible"]
+      "one-of": [
+        "claude",
+        "gemini",
+        "openai-compatible"
+      ]
     },
     "ai-model": {
       "type": "string",
