@@ -5,18 +5,27 @@ on:
     branches: [ main ]
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout GD Infinity source
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
       - name: Build Geode mod
         uses: geode-sdk/build-geode-mod@main
         with:
           sdk: latest
           target: Android64
-      - name: Upload .geode artifact
+
+      - name: Upload compiled Geode mod
         uses: actions/upload-artifact@v4
         with:
           name: GD-Infinity-Android64
-          path: build-android64/*.geode
+          path: output/*.geode
           if-no-files-found: error
