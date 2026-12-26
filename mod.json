@@ -1,0 +1,10 @@
+{
+  "geode": "4.0.0",
+  "gd": "2.2074",
+  "id": "infinity.gd_infinity",
+  "name": "GD Infinity",
+  "version": "0.1.0",
+  "developer": "yeinnerazahel-droid",
+  "description": "AI-assisted Geometry Dash level creation toolkit for Android. Initial development scaffold.",
+  "dependencies": {}
+}
