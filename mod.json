@@ -3,8 +3,57 @@
   "gd": "2.2074",
   "id": "infinity.gd_infinity",
   "name": "GD Infinity",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "developer": "yeinnerazahel-droid",
-  "description": "AI-assisted Geometry Dash level creation toolkit for Android. Initial development scaffold.",
-  "dependencies": {}
+  "description": "AI-assisted Geometry Dash level creation toolkit with configurable AI providers and a neon interface.",
+  "dependencies": {},
+  "settings": {
+    "ai-title": {
+      "type": "title",
+      "name": "INFINITY AI",
+      "description": "Configura un proveedor de IA. Gemini ofrece una cuota gratuita sujeta a los límites y condiciones de Google."
+    },
+    "ai-provider": {
+      "type": "string",
+      "name": "Proveedor de IA",
+      "default": "gemini",
+      "one-of": ["gemini", "openai-compatible"]
+    },
+    "ai-model": {
+      "type": "string",
+      "name": "Modelo",
+      "default": "gemini-2.5-flash"
+    },
+    "ai-api-key": {
+      "type": "string",
+      "name": "API key",
+      "default": "",
+      "description": "Tu clave se guarda en la configuración local de Geode; no la compartas ni publiques capturas que la muestren."
+    },
+    "ai-base-url": {
+      "type": "string",
+      "name": "URL base compatible con OpenAI",
+      "default": "https://api.openai.com/v1",
+      "description": "Solo se usa cuando el proveedor es openai-compatible. Debe ser una URL HTTPS de confianza."
+    },
+    "visual-title": {
+      "type": "title",
+      "name": "ASPECTO NEÓN"
+    },
+    "neon-background": {
+      "type": "bool",
+      "name": "Fondo neón animado",
+      "default": true
+    },
+    "neon-intensity": {
+      "type": "int",
+      "name": "Intensidad de luces",
+      "default": 2,
+      "min": 1,
+      "max": 3,
+      "control": {
+        "slider": true
+      }
+    }
+  }
 }
